@@ -1,0 +1,1 @@
+PASS: 24 software checks (state, LEDs, buttons, bounds, sensor error, LCD, UART).

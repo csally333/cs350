@@ -1,0 +1,2 @@
+PASS: Morse sequences, pulse/gap timing, exclusive LEDs, LCD width, deferred switching, double-press cancellation.
+Message switches: [(0.0, 'SOS'), (17.0, 'OK'), (47.0, 'SOS'), (81.0, 'OK')]
